@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="delivery_30m"
+        android:enabled="true"
+        android:icon="@drawable/ic_delivery_tile"
+        android:shortcutShortLabel="@string/shortcut_delivery_30m"
+        android:shortcutLongLabel="@string/shortcut_delivery_30m_long">
+        <intent
+            android:action="com.silentcut.app.ACTION_DELIVERY_30M"
+            android:targetPackage="com.silentcut.app"
+            android:targetClass="com.silentcut.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="delivery_60m"
+        android:enabled="true"
+        android:icon="@drawable/ic_delivery_tile"
+        android:shortcutShortLabel="@string/shortcut_delivery_60m"
+        android:shortcutLongLabel="@string/shortcut_delivery_60m_long">
+        <intent
+            android:action="com.silentcut.app.ACTION_DELIVERY_60M"
+            android:targetPackage="com.silentcut.app"
+            android:targetClass="com.silentcut.app.MainActivity" />
+    </shortcut>
+</shortcuts>

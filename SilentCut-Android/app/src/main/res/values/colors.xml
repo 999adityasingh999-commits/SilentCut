@@ -1,0 +1,12 @@
+<resources>
+    <color name="cg_bg">#090D12</color>
+    <color name="cg_surface">#121923</color>
+    <color name="cg_surface_alt">#182230</color>
+    <color name="cg_stroke">#223042</color>
+    <color name="cg_primary">#10B981</color>
+    <color name="cg_primary_dark">#059669</color>
+    <color name="cg_amber">#F59E0B</color>
+    <color name="cg_red">#EF4444</color>
+    <color name="cg_text_primary">#F8FAFC</color>
+    <color name="cg_text_muted">#94A3B8</color>
+</resources>

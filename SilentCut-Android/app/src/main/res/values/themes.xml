@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.SilentCut" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/cg_primary</item>
+        <item name="colorPrimaryVariant">@color/cg_primary_dark</item>
+        <item name="colorOnPrimary">#052E16</item>
+        <item name="colorSecondary">@color/cg_primary</item>
+        <item name="android:windowBackground">@color/cg_bg</item>
+        <item name="android:statusBarColor">@color/cg_bg</item>
+        <item name="android:navigationBarColor">@color/cg_bg</item>
+    </style>
+</resources>

@@ -1,0 +1,3 @@
+-keep class com.silentcut.app.service.SpamCallScreeningService { *; }
+-keep class com.silentcut.app.service.DeliveryModeTileService { *; }
+-keep class com.silentcut.app.service.SilentCutMessagingService { *; }

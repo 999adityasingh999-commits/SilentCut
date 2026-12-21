@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SilentCut</string>
+    <string name="shortcut_delivery_30m">Delivery 30m</string>
+    <string name="shortcut_delivery_30m_long">Allow Unknown Calls (30 min)</string>
+    <string name="shortcut_delivery_60m">Delivery 1 hr</string>
+    <string name="shortcut_delivery_60m_long">Allow Unknown Calls (1 hour)</string>
+</resources>
