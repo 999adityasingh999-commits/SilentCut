@@ -72,7 +72,7 @@ object GenuineCallerNotifier {
         )
 
         val message = if (transcript.isNotBlank()) {
-            "Verified human: "$transcript""
+            "Verified human: \"$transcript\""
         } else {
             "Verified human caller — tap to call back or save contact."
         }
